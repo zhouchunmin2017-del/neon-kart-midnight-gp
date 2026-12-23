@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Neon Kart: Midnight Grand Prix</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="540" aria-label="Neon Kart Midnight Grand Prix game canvas"></canvas>
+
+  <div id="overlay">
+    <div class="panel" id="panel">
+      <p class="kicker">MIDNIGHT GRAND PRIX · 3 LAPS · 8 KARTS</p>
+      <h1>NEON KART</h1>
+      <p class="sub">Race the neon coast road after midnight. Thread the curves,
+        draft past seven rivals, grab nitro canisters and burn them on the straights.</p>
+      <div class="keys">
+        <span><b>↑ / W</b> accelerate</span><span><b>↓ / S</b> brake</span>
+        <span><b>← → / A D</b> steer</span><span><b>Shift / Space</b> nitro</span>
+        <span><b>P</b> pause</span><span><b>M</b> mute</span><span><b>R</b> restart</span>
+      </div>
+      <button id="startBtn" type="button">🏁 Start race</button>
+      <p class="tip">Off-road grass kills your speed. Bumping a rival does too — pick your gap.</p>
+    </div>
+  </div>
+
+  <div id="touch" aria-hidden="false">
+    <div class="cluster left">
+      <button data-key="left" type="button" aria-label="Steer left">◀</button>
+      <button data-key="right" type="button" aria-label="Steer right">▶</button>
+    </div>
+    <div class="cluster right">
+      <button data-key="brake" type="button" aria-label="Brake">▼</button>
+      <button data-key="nitro" class="nitro" type="button" aria-label="Nitro">N₂O</button>
+      <button data-key="gas" class="gas" type="button" aria-label="Accelerate">▲</button>
+    </div>
+  </div>
+
+  <div id="corner">
+    <button id="pauseBtn" type="button" aria-label="Pause">⏸</button>
+    <button id="muteBtn" type="button" aria-label="Mute">🔊</button>
+  </div>
+</main>
+<script src="src/main.js"></script>
+</body>
+</html>
